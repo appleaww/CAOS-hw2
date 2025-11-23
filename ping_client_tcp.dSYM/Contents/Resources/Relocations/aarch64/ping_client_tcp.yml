@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/artemmoroz/Downloads/PIngPongProject/output/ping_client_tcp'
+relocations:     []
+...
